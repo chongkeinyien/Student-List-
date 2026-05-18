@@ -1,0 +1,34 @@
+body{
+  background-color: aliceblue;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+img:hover{
+  transform: translateY(-30px) ;
+}
+
+button{
+  width: 300px;
+  background-color:cornflowerblue;
+  color: white;
+  padding: 10px;
+  border-radius: 30px;
+  font-size: large;
+  cursor: pointer;
+}
+
+button:hover{
+  background-color:darkslateblue;
+}
+
+#viewStudents{
+  background-color: transparent;
+  color: black;
+  border: 3px solid black;
+}
+
+#viewStudents:hover{
+  background-color: aquamarine;
+}
